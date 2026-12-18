@@ -1,0 +1,4 @@
+@mixin text-size($wdth, $fz) {
+    width: $wdth;
+    font-size: $fz;
+}

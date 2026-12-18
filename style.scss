@@ -1,0 +1,44 @@
+@use "variables";
+@use "mixins";
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+header {
+  font-size: 12px;
+  padding: 18px;
+  color: variables.$secondary-color;
+  background-color: variables.$primary-color;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  gap: 20px;
+  background-color: variables.$secondary-color;
+  h2 {
+    text-align: center;
+    @include mixins.text-size(450px, 50px);
+    color: variables.$primary-color;
+  }
+  p {
+    text-align: center;
+    @include mixins.text-size(30%, 18px);
+    font-weight: 600;
+    color: variables.$primary-color;
+  }
+  button {
+    @include mixins.text-size(160px, 16px);
+    padding: 14px;
+    border: none;
+    color: variables.$secondary-color;
+    background-color: variables.$primary-color;
+  }
+}
